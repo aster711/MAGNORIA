@@ -1,0 +1,5 @@
+{
+  "name": "MAGNRIA(画像生成)",
+  "description": "An application to generate images using prompts and up to 3 source images with the Gemini 'nano-banana' model.",
+  "requestFramePermissions": []
+}
